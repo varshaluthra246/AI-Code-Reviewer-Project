@@ -2,4 +2,4 @@ streamlit
 google-genai
 radon
 streamlit-ace
-python dotenv
+python-dotenv
