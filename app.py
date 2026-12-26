@@ -104,7 +104,8 @@ placeholder_code = {
 if HAS_ACE:
     code_input = st_ace(
         value=placeholder_code,
-        language=LANGUAGE_CONFIG[language]["ace_mode"],
+        #language=LANGUAGE_CONFIG[language]["ace_mode"],
+        language=LANGUAGE_CONFIG[language].get("ace_mode", "python"),
         theme="tomorrow_night",
         font_size=14,
         height=300,
