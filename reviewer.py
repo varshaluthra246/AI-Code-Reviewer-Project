@@ -1,3 +1,4 @@
+import streamlit as st
 from google import genai
 from utils import safe_json_parse
 from google.genai import types
@@ -51,12 +52,8 @@ Rules
 
 
 def get_client():
-    #api_key = "GEMINI API KEY"
 
-    if not api_key:
-        raise EnvironmentError(
-            "GEMINI_API_KEY not found."
-        )
+    api_key = st.secrets["GEMINI_API_KEY"]
 
     return genai.Client(api_key=api_key)
 
