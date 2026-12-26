@@ -72,7 +72,9 @@ Code:
 Return your review strictly as the JSON schema described in your instructions."""
 
 
+
 def review_code(code, language):
+
     if not code or not code.strip():
         return {
             "bugs": [],
@@ -84,8 +86,8 @@ def review_code(code, language):
             "error": True,
         }
 
-        #syntax check
-        syntax_result = check_syntax(code, language)
+    # Syntax Check
+    syntax_result = check_syntax(code, language)
 
     if not syntax_result["valid"]:
         return {
@@ -97,14 +99,12 @@ def review_code(code, language):
             "overall_score": 1,
         }
 
-    
     # Static Analysis
-    static_bugs = analyze_static(code,language)
+    static_bugs = analyze_static(code, language)
 
     # Gemini Review
-    client = get_client()
-
     try:
+        client = get_client()
 
         response = client.models.generate_content(
             model=MODEL_NAME,
@@ -117,11 +117,12 @@ def review_code(code, language):
         )
 
         raw_text = response.text
-
         result = safe_json_parse(raw_text)
 
-    except Exception as e:
+        if not isinstance(result, dict):
+            raise ValueError("Invalid JSON response from Gemini.")
 
+    except Exception as e:
         return {
             "bugs": static_bugs,
             "improvements": [],
