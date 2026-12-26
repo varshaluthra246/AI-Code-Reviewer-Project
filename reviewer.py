@@ -51,7 +51,8 @@ Rules
 
 
 def get_client():
-    api_key = "AIzaSyCUESvMoPdfrhrbZ2siSA2mB4viyI-saGE"
+
+	api_key = st.secrets["GEMINI_API_KEY"]
 
     if not api_key:
         raise EnvironmentError(
