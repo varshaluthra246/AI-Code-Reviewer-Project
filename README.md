@@ -4,6 +4,8 @@ Your Personal AI Assistant for Better Code
 # 🎥 Project Overview
 An intelligent AI Code Reviewer built using Python, Gemini API, Static Analysis, Radon & Streamlit.
 
+<a href = "https://aicode-reviewer-project.streamlit.app/"> <b> VIEW LIVE PROJECT </b> </a>
+
 Instead of simply checking whether your code runs, this application performs a detailed review of your Python code by combining traditional code analysis techniques with the power of Google's Gemini AI.
 
 The system helps developers and students:
