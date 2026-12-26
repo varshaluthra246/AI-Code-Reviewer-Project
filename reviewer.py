@@ -51,8 +51,7 @@ Rules
 
 
 def get_client():
-
-	api_key = st.secrets["GEMINI_API_KEY"]
+    #api_key = "GEMINI API KEY"
 
     if not api_key:
         raise EnvironmentError(
@@ -88,8 +87,8 @@ def review_code(code, language):
             "error": True,
         }
 
-	#syntax check
-    syntax_result = check_syntax(code, language)
+        #syntax check
+        syntax_result = check_syntax(code, language)
 
     if not syntax_result["valid"]:
         return {
