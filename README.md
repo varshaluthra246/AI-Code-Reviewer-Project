@@ -74,22 +74,26 @@ The system helps developers and students:
 # 🏠 Home Dashboard
 
 <img width="1871" height="795" alt="img1" src="https://github.com/user-attachments/assets/e3e75eb3-cd16-4710-b106-94423f146816" />
+<img width="1920" height="789" alt="img2" src="https://github.com/user-attachments/assets/707b01d7-3b04-4fd4-842e-d65c9bb1a188" />
+
 
 # ✍️ Improvements
 
-<img width="1870" height="732" alt="img2" src="https://github.com/user-attachments/assets/9c1dc8d6-f05a-476d-aa46-b46a4e748a7f" />
+<img width="1920" height="766" alt="img3" src="https://github.com/user-attachments/assets/0710f1cc-c4b6-469d-9d52-aaed5e0ac803" />
+
 
 # 📊 Complexity Analysis
 
-<img width="1920" height="685" alt="img3" src="https://github.com/user-attachments/assets/82ace48c-3d36-4394-9752-43d37af5cfa3" />
+<img width="1920" height="766" alt="img3" src="https://github.com/user-attachments/assets/8a314f1e-a389-433e-be3a-571585917ddc" />
 
-<img width="1858" height="688" alt="img4" src="https://github.com/user-attachments/assets/54e2a1d2-4734-4f3d-af54-47ae4ea103dc" />
 
 # 🤖 AI Review Report
 
-<img width="1852" height="730" alt="img5" src="https://github.com/user-attachments/assets/f6685518-d993-4ec2-aa7c-b0f7df154efb" />
+<img width="1873" height="773" alt="img4" src="https://github.com/user-attachments/assets/37905fd5-1428-43bf-af6e-2c7cbe6104cb" />
 
-<img width="1920" height="760" alt="img6" src="https://github.com/user-attachments/assets/57bfad12-383e-4337-a771-60669dee2d83" />
+<img width="1850" height="694" alt="img5" src="https://github.com/user-attachments/assets/0c75d5ca-b4d1-4964-885f-3eb396feadd5" />
+
+<img width="1920" height="753" alt="img6" src="https://github.com/user-attachments/assets/8941b2ce-4a8d-452e-bfba-10069bcc0bd5" />
 
 # 🚀 Getting Started
 
